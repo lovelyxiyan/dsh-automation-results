@@ -1,0 +1,3 @@
+- insert:
+    - id: 'dsh-automation-results:results'
+      name: 'dsh-automation-results'
