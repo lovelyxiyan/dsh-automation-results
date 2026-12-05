@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Automation results",
+    "description": "Every run of DSH's native automation tasks in one page: task name, run time, and the result that run produced in its target session. Opened from a left-sidebar entry below New session and above the workspace list. Read-only; it never changes a task."
+  }
+}
